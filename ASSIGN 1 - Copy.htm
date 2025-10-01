@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+        header {
+            background-color: #ff3366;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+        h2 {
+            color: #ff3366;
+        }
+        .products {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .product {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            width: 220px;
+            text-align: center;
+            padding: 10px;
+        }
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #ff3366;
+            color: white;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Fashion Store</h1>
+        <p>Trendy • Affordable • Stylish</p>
+    </header>
+
+    <div class="container">
+        <h2>Our Fashion Collection</h2>
+        <div class="products">
+            <div class="product">
+                <img src="https://via.placeholder.com/220x180" alt="Dress">
+                <h3>Summer Dress</h3>
+                <p>$40</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/220x180" alt="Shoes">
+                <h3>Stylish Shoes</h3>
+                <p>$60</p>
+            </div>
+            <div class="product">
+                <img src="https://via.placeholder.com/220x180" alt="Bag">
+                <h3>Handbag</h3>
+                <p>$35</p>
+            </div>
+        </div>
+
+        <h2>Upcoming Sale Offers</h2>
+        <table>
+            <tr>
+                <th>Sale Event</th>
+                <th>Discount</th>
+                <th>Date</th>
+            </tr>
+            <tr>
+                <td>Black Friday</td>
+                <td>50% Off</td>
+                <td>25 Nov 2025</td>
+            </tr>
+            <tr>
+                <td>Christmas Sale</td>
+                <td>Buy 2 Get 1 Free</td>
+                <td>20 Dec 2025</td>
+            </tr>
+            <tr>
+                <td>New Year Sale</td>
+                <td>30% Off</td>
+                <td>1 Jan 2026</td>
+            </tr>
+        </table>
+
+        <h2>Why Shop With Us?</h2>
+        <p>
+            ✔ Wide variety of fashion items <br>
+            ✔ Affordable prices <br>
+            ✔ Fast delivery <br>
+            ✔ Easy returns
+        </p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Fashion Store. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
